@@ -40,7 +40,7 @@
         "express": "4.22.1",
         "express-rate-limit": "8.2.1",
         "express-session": "1.18.2",
-        "mongodb": "6.21.0",
+        "mongodb": "7.8.0",
         "passport": "0.7.0",
         "pretty-bytes": "7.1.0",
         "saslprep": "1.0.3"
